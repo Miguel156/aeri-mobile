@@ -59,7 +59,7 @@
     <string name="loading">Carregando</string>
     <!-- An album or playlist page whose every song is hidden by Hide explicit; %1$d is how many. -->
     <plurals name="all_explicit_hidden" tools:ignore="ImpliedQuantity">
-        <item quantity="one">A única música é explícita. Ocultar explícitas está ativado.</item>
+        <item quantity="one">%1$d música é explícita. Ocultar explícitas está ativado.</item>
         <item quantity="many">Todas as %1$d músicas são explícitas. Ocultar explícitas está ativado.</item>
         <item quantity="other">Todas as %1$d músicas são explícitas. Ocultar explícitas está ativado.</item>
     </plurals>
@@ -442,7 +442,6 @@
     <string name="jam_join_session">Entrar em uma jam</string>
     <string name="jam_join_desc">Digite o código do anfitrião ou abra o link que ele compartilhou.</string>
     <string name="jam_join_button">Entrar</string>
-    <string name="jam_code_hint" translatable="false">ABC234</string>
     <string name="jam_connecting">Conectando…</string>
     <string name="jam_reconnecting">Conexão perdida, reconectando…</string>
     <string name="jam_share_code">Compartilhe este código ou link com seus amigos</string>

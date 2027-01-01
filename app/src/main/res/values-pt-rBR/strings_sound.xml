@@ -80,7 +80,7 @@
         <item quantity="other">%1$d músicas</item>
     </plurals>
     <plurals name="song_sounds_forgotten" tools:ignore="ImpliedQuantity">
-        <item quantity="one">Som próprio desta música esquecido</item>
+        <item quantity="one">Som de %1$d música esquecido</item>
         <item quantity="many">Som de %1$d músicas esquecido</item>
         <item quantity="other">Som de %1$d músicas esquecido</item>
     </plurals>
